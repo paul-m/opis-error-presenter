@@ -14,7 +14,7 @@ class DefaultTranslator implements MessageTranslator
 
     protected $messages = [];
 
-    public function __construct(LocaleLoader $localeLoader = null)
+    public function __construct(?LocaleLoader $localeLoader = null)
     {
         $this->messages = ($localeLoader ?? new ArrayLocaleLoader())->load();
     }
